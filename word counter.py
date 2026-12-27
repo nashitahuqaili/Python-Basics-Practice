@@ -1,0 +1,1 @@
+user = input("python is easy and pyhton is fun")
